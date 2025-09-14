@@ -1969,49 +1969,49 @@ __metadata:
   linkType: hard
 
 "@jridgewell/trace-mapping@npm:^0.3.23, @jridgewell/trace-mapping@npm:^0.3.24, @jridgewell/trace-mapping@npm:^0.3.25, @jridgewell/trace-mapping@npm:^0.3.28":
-  version: 0.3.30
-  resolution: "@jridgewell/trace-mapping@npm:0.3.30"
+  version: 0.3.31
+  resolution: "@jridgewell/trace-mapping@npm:0.3.31"
   dependencies:
     "@jridgewell/resolve-uri": ^3.1.0
     "@jridgewell/sourcemap-codec": ^1.4.14
-  checksum: 26edb94faf6f02df346e3657deff9df3f2f083195cbda62a6cf60204d548a0a6134454cbc3af8437392206a89dfb3e72782eaf78f49cbd8924400e55a6575e72
+  checksum: af8fda2431348ad507fbddf8e25f5d08c79ecc94594061ce402cf41bc5aba1a7b3e59bf0fd70a619b35f33983a3f488ceeba8faf56bff784f98bb5394a8b7d47
   languageName: node
   linkType: hard
 
-"@keplr-wallet/common@npm:0.12.270, @keplr-wallet/common@npm:^0.12.175":
-  version: 0.12.270
-  resolution: "@keplr-wallet/common@npm:0.12.270"
+"@keplr-wallet/common@npm:0.12.271, @keplr-wallet/common@npm:^0.12.175":
+  version: 0.12.271
+  resolution: "@keplr-wallet/common@npm:0.12.271"
   dependencies:
-    "@keplr-wallet/crypto": 0.12.270
-    "@keplr-wallet/types": 0.12.270
+    "@keplr-wallet/crypto": 0.12.271
+    "@keplr-wallet/types": 0.12.271
     buffer: ^6.0.3
     delay: ^4.4.0
-  checksum: c40fc71ae8378b05fffc728d72f48dee5f7fa11eb6a4d8c7b578f9b29a64ad9a82440fc0007d21402953811be7b49746f84665877d295464fb2a4b04565a7358
+  checksum: 6179114664623173e9a69e5480184a495006472a7a33da674534e2e97167a1700b2a130eb7e565ab1590be5146d980e797bbad7ebe0d122bb8e09aab33c8b1ac
   languageName: node
   linkType: hard
 
 "@keplr-wallet/cosmos@npm:^0.12.175":
-  version: 0.12.270
-  resolution: "@keplr-wallet/cosmos@npm:0.12.270"
+  version: 0.12.271
+  resolution: "@keplr-wallet/cosmos@npm:0.12.271"
   dependencies:
     "@ethersproject/address": ^5.6.0
-    "@keplr-wallet/common": 0.12.270
-    "@keplr-wallet/crypto": 0.12.270
-    "@keplr-wallet/proto-types": 0.12.270
-    "@keplr-wallet/simple-fetch": 0.12.270
-    "@keplr-wallet/types": 0.12.270
-    "@keplr-wallet/unit": 0.12.270
+    "@keplr-wallet/common": 0.12.271
+    "@keplr-wallet/crypto": 0.12.271
+    "@keplr-wallet/proto-types": 0.12.271
+    "@keplr-wallet/simple-fetch": 0.12.271
+    "@keplr-wallet/types": 0.12.271
+    "@keplr-wallet/unit": 0.12.271
     bech32: ^1.1.4
     buffer: ^6.0.3
     long: ^4.0.0
     protobufjs: ^6.11.2
-  checksum: a961720bce8b8d0bb5b21204e558abc82cb5b097f5d1fa07bed6e626ddf624e12b8e5a94102170a37e274da27af3d5b840b2d5ebaa47f91e0bc54f528562b9ba
+  checksum: 401d14152697445b5eedb7ad47bcb9059355b611ecce7085ac9d95926f1782fc103ef6f20f2e35c6160af6126059b20a5868160d6ae06cc7f04b3b3092392827
   languageName: node
   linkType: hard
 
-"@keplr-wallet/crypto@npm:0.12.270":
-  version: 0.12.270
-  resolution: "@keplr-wallet/crypto@npm:0.12.270"
+"@keplr-wallet/crypto@npm:0.12.271":
+  version: 0.12.271
+  resolution: "@keplr-wallet/crypto@npm:0.12.271"
   dependencies:
     "@noble/curves": ^1.4.2
     "@noble/hashes": ^1.4.0
@@ -2023,60 +2023,60 @@ __metadata:
   peerDependencies:
     bitcoinjs-lib: ^6
     starknet: ^7
-  checksum: 4c3ff5dde9e6e6b246cfaa2c5b654120d791a33e88900e7d8ddac05de10af316d3025feababf6e64e40782d09c8b97ef0c07d61110b7cb96623b5c54344fb5e9
+  checksum: cc401a6c31e27b37ccbdb89b0a52cfe61e970a0494f3f31e06b57ca2eeb743b55be6308edf90a210b61a303dc7529845a7432f15ef3053b0c07dee1e457c93bf
   languageName: node
   linkType: hard
 
-"@keplr-wallet/proto-types@npm:0.12.270":
-  version: 0.12.270
-  resolution: "@keplr-wallet/proto-types@npm:0.12.270"
+"@keplr-wallet/proto-types@npm:0.12.271":
+  version: 0.12.271
+  resolution: "@keplr-wallet/proto-types@npm:0.12.271"
   dependencies:
     long: ^4.0.0
     protobufjs: ^6.11.2
-  checksum: 9b5da3279b42ac6bf71ece2087d5a78ef1188d9e2dc472cda844de2a01228548965bfc973145abbd3376ab273ed5852bbfae3ef72435989662db22818db331cc
+  checksum: 41ebdae06b220deb0086bbd52001bf19c2ea6943fb592d1c2a961fcd07673aeb5010a2dfb884395f3e2100f9e9abab746332ba6125502fd22e0a367a8d3ed97e
   languageName: node
   linkType: hard
 
 "@keplr-wallet/provider-extension@npm:^0.12.175":
-  version: 0.12.270
-  resolution: "@keplr-wallet/provider-extension@npm:0.12.270"
+  version: 0.12.271
+  resolution: "@keplr-wallet/provider-extension@npm:0.12.271"
   dependencies:
-    "@keplr-wallet/types": 0.12.270
+    "@keplr-wallet/types": 0.12.271
     deepmerge: ^4.2.2
     long: ^4.0.0
     uuid: ^11.1.0
   peerDependencies:
     starknet: ^7
-  checksum: 6e51fe8c6636fa68162b4c5a492ef9d14980f483c4a6626dedc5b216f2106b07c12a18f9bb684ec0c7672bfba47f182638a9878018444f079db30c9c99cdb8c8
+  checksum: db547eb8323ea3de9d9485717b4a06616aafa3d3ab85ca23938f32219f57aa8c4268efca1325e446a12036e94b66b355fcab6b03dba7014faa498192d9dbe114
   languageName: node
   linkType: hard
 
-"@keplr-wallet/simple-fetch@npm:0.12.270":
-  version: 0.12.270
-  resolution: "@keplr-wallet/simple-fetch@npm:0.12.270"
-  checksum: 151dd4b677ef0e80bba5959e35c32cad74ed056e0209affda8f36d1b19b659a202a7f0067ed081e0e6c987c65b8a5182cc87f972178d8e348b2f89ac17f1df7e
+"@keplr-wallet/simple-fetch@npm:0.12.271":
+  version: 0.12.271
+  resolution: "@keplr-wallet/simple-fetch@npm:0.12.271"
+  checksum: 518d9e32122bb8cd291151d6bdc90192de198adc3c03e54177c6d4fbcb46810201cde9737d1768c34491e135baf2d6ea22a5fb877c9d93629fd3bd6f81d7327f
   languageName: node
   linkType: hard
 
-"@keplr-wallet/types@npm:0.12.270, @keplr-wallet/types@npm:^0.12.175":
-  version: 0.12.270
-  resolution: "@keplr-wallet/types@npm:0.12.270"
+"@keplr-wallet/types@npm:0.12.271, @keplr-wallet/types@npm:^0.12.175":
+  version: 0.12.271
+  resolution: "@keplr-wallet/types@npm:0.12.271"
   dependencies:
     long: ^4.0.0
   peerDependencies:
     starknet: ^7
-  checksum: 619428a46fceceab37e24d8876edb6703dd8b602b2dcb821e76279240e7a17b7482071bf4701f6036b265573f66245bbba27a37602b12e0b46eb4225f1d91121
+  checksum: 949166bb7a156dce0b989208a8a94f3ab8e82a0f24f19f90c48c5b4e7efc822327d7b230d82662b9e02c251f5e3bdfd9cda119f84a1b71ed2bada733ef021e46
   languageName: node
   linkType: hard
 
-"@keplr-wallet/unit@npm:0.12.270, @keplr-wallet/unit@npm:^0.12.175":
-  version: 0.12.270
-  resolution: "@keplr-wallet/unit@npm:0.12.270"
+"@keplr-wallet/unit@npm:0.12.271, @keplr-wallet/unit@npm:^0.12.175":
+  version: 0.12.271
+  resolution: "@keplr-wallet/unit@npm:0.12.271"
   dependencies:
-    "@keplr-wallet/types": 0.12.270
+    "@keplr-wallet/types": 0.12.271
     big-integer: ^1.6.48
     utility-types: ^3.10.0
-  checksum: 257aba0b9856b4a6867e12ab7444087b30e4776ea04b142c98b69f07bbc395f8b6092dd8ebd402a88a2dc381010178bdbf435d6bc86bfa379bb27894ddff423c
+  checksum: 4c8383da29aa91b4b7bb5eae621d935358f84bb9eb3665940a8c01658435cdaec5a28b020671afca7498b21e72dbfc742c1f4d1e61d31ab78306e9b250fedc79
   languageName: node
   linkType: hard
 
@@ -4051,7 +4051,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@starknet-react/chains@npm:^5.0.1":
+"@starknet-react/chains@npm:^5.0.1, @starknet-react/chains@npm:^5.0.2":
   version: 5.0.2
   resolution: "@starknet-react/chains@npm:5.0.2"
   checksum: 674b238a81bec2cad0667914015e3ab4e350dc4857cb99e119212acaa1255079f02147dd282f23a6fe951924021b10bd9e53b435cfe3884ceb81d9ae47f128b7
@@ -4059,11 +4059,11 @@ __metadata:
   linkType: hard
 
 "@starknet-react/core@npm:^5.0.1":
-  version: 5.0.1
-  resolution: "@starknet-react/core@npm:5.0.1"
+  version: 5.0.2
+  resolution: "@starknet-react/core@npm:5.0.2"
   dependencies:
     "@starknet-io/types-js": ^0.7.10
-    "@starknet-react/chains": ^5.0.1
+    "@starknet-react/chains": ^5.0.2
     "@tanstack/react-query": ^5.25.0
     abi-wan-kanabi: ^2.2.4
     eventemitter3: ^5.0.1
@@ -4073,7 +4073,7 @@ __metadata:
     get-starknet-core: ^4.0.0
     react: ^18.0
     starknet: ^8.1.2
-  checksum: 47bfec581b03a9f6f692510107aa55f59557dce5e336b532210371d8294303e5b8d6cd9fc1f9f678746341414a274023e9313148d608861c8d5c5f8cab96eac5
+  checksum: 5f26cbf453e382834fb34e419ddd299c90ad1bde8ef66dec8817d1d260acddec7eeba317c11bef7a6b304a015b1310be3f87b839081f600b702da407a7fc2dbc
   languageName: node
   linkType: hard
 
@@ -4287,21 +4287,21 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@tanstack/query-core@npm:5.87.1":
-  version: 5.87.1
-  resolution: "@tanstack/query-core@npm:5.87.1"
-  checksum: 3dc20d40221948a783af3e7e9b489f1264513121dfd7cad21ccf58c2cb58bfe5fd095d061560682860823def56d8492bc45e657cc7ce71927b8cf3041c7e9ee5
+"@tanstack/query-core@npm:5.87.4":
+  version: 5.87.4
+  resolution: "@tanstack/query-core@npm:5.87.4"
+  checksum: 59b6226d27641304e3c68a803e911a7ee76395fdd8b246ec180dd724144f38cf4d0244da7fd7390346a842d04d998ac1b1a4139c9c42f22b39af16c5b8879961
   languageName: node
   linkType: hard
 
 "@tanstack/react-query@npm:^5.25.0":
-  version: 5.87.1
-  resolution: "@tanstack/react-query@npm:5.87.1"
+  version: 5.87.4
+  resolution: "@tanstack/react-query@npm:5.87.4"
   dependencies:
-    "@tanstack/query-core": 5.87.1
+    "@tanstack/query-core": 5.87.4
   peerDependencies:
     react: ^18 || ^19
-  checksum: dfed112b7a39eed1fe65f037692dd9e0004ea6e2e1798b7a344a85aa8ce686b7b1ce65406c09d40e8de79e4bfe9bde895f7fe89aae84460c589f497315a5106f
+  checksum: d458d046693528e5c3c687bd4e873d63454eb38e52e6ff645e776566bac8aba6cfac25e65a3be0213f2338111b50199a5eb27e349f3de7c360d23ab339822210
   languageName: node
   linkType: hard
 
@@ -4403,11 +4403,11 @@ __metadata:
   linkType: hard
 
 "@tybys/wasm-util@npm:^0.10.0":
-  version: 0.10.0
-  resolution: "@tybys/wasm-util@npm:0.10.0"
+  version: 0.10.1
+  resolution: "@tybys/wasm-util@npm:0.10.1"
   dependencies:
     tslib: ^2.4.0
-  checksum: c3034e0535b91f28dc74c72fc538f353cda0fa9107bb313e8b89f101402b7dc8e400442d07560775cdd7cb63d33549867ed776372fbaa41dc68bcd108e5cff8a
+  checksum: b8b281ffa9cd01cb6d45a4dddca2e28fd0cb6ad67cf091ba4a73ac87c0d6bd6ce188c332c489e87c20b0750b0b6fe3b99e30e1cd2227ec16da692f51c778944e
   languageName: node
   linkType: hard
 
@@ -4561,11 +4561,11 @@ __metadata:
   linkType: hard
 
 "@types/node@npm:*, @types/node@npm:>=13.7.0":
-  version: 24.3.1
-  resolution: "@types/node@npm:24.3.1"
+  version: 24.4.0
+  resolution: "@types/node@npm:24.4.0"
   dependencies:
-    undici-types: ~7.10.0
-  checksum: 6ba670d2c3ba88038e6f312641fe934479f961bd10610f007e7c26ba9c208eaddc829a1e6533c7a168982f84047c3c744c0488549963bd64f136df3551716746
+    undici-types: ~7.11.0
+  checksum: a081561c1bd434f2c82e528aa39d6e24433de521f638a5b0a7c2a1e2013351a556011894bcda7983016bdecb4ae5ee80672b0a96167c9b6be5ab948fcc827d00
   languageName: node
   linkType: hard
 
@@ -4593,11 +4593,11 @@ __metadata:
   linkType: hard
 
 "@types/node@npm:^22":
-  version: 22.18.1
-  resolution: "@types/node@npm:22.18.1"
+  version: 22.18.3
+  resolution: "@types/node@npm:22.18.3"
   dependencies:
     undici-types: ~6.21.0
-  checksum: c1e6d832a081737d5b52861640e6fefe890df7dde3926c5346cf4f007eb65374467a4636be587feb35430be31e60229ec8cd8308e19deb1f9e9c4dcbd8f17def
+  checksum: a187fba6b48886e8c3e083eb62a98e6093fb7aa65b9157b7a0a951a5e2815c22047bd0456c039189a4b4ff5ed5e2663de522ae4cc760d195492b8f668dfbff67
   languageName: node
   linkType: hard
 
@@ -4643,11 +4643,11 @@ __metadata:
   linkType: hard
 
 "@types/react@npm:*":
-  version: 19.1.12
-  resolution: "@types/react@npm:19.1.12"
+  version: 19.1.13
+  resolution: "@types/react@npm:19.1.13"
   dependencies:
     csstype: ^3.0.2
-  checksum: da3affb60344c8868076e73bf92474faceef814ad3097a240ea533d80950431078f1bc41bdca771287acafe4488a98d5ac1b083c2ca914ee7f748acb4d849efb
+  checksum: def174cf34e8450ea326d02e3b3a9378e51aaa71e6dd25e5f6750ddc5f3eda5099bf1b5c415cb911d91bec354b9ef25c99e55a1deedf483b93ed698da0e20ab4
   languageName: node
   linkType: hard
 
@@ -6241,6 +6241,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"baseline-browser-mapping@npm:^2.8.2":
+  version: 2.8.3
+  resolution: "baseline-browser-mapping@npm:2.8.3"
+  bin:
+    baseline-browser-mapping: dist/cli.js
+  checksum: 5b68bebb5ff1e2266e9252fdf13f23679ebd3b884cc4165a7257e6a09c5fdc51a1fb98bac24a78e3bf7c429f7a4c05743733e6255f0a6403ace8e6fcefd2ed53
+  languageName: node
+  linkType: hard
+
 "bech32@npm:^1.1.4":
   version: 1.1.4
   resolution: "bech32@npm:1.1.4"
@@ -6359,16 +6368,17 @@ __metadata:
   linkType: hard
 
 "browserslist@npm:^4.24.0, browserslist@npm:^4.25.3":
-  version: 4.25.4
-  resolution: "browserslist@npm:4.25.4"
+  version: 4.26.0
+  resolution: "browserslist@npm:4.26.0"
   dependencies:
-    caniuse-lite: ^1.0.30001737
-    electron-to-chromium: ^1.5.211
-    node-releases: ^2.0.19
+    baseline-browser-mapping: ^2.8.2
+    caniuse-lite: ^1.0.30001741
+    electron-to-chromium: ^1.5.218
+    node-releases: ^2.0.21
     update-browserslist-db: ^1.1.3
   bin:
     browserslist: cli.js
-  checksum: 936db8d7801576a93bc47f0ecd5a2d8424417bd62e0c94dbd7e6aa02493108e4362b4140d1904c070bcc64430c4d6987980fa02b75d38839db75af3951ce3605
+  checksum: 7188de936499e7a68234c740f10fd5167191d7a033964f572201d4df71919997c8ba1053027f066e8c01189df06840a1570b35e871796fd87fcb05141e8428f2
   languageName: node
   linkType: hard
 
@@ -6512,7 +6522,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"caniuse-lite@npm:^1.0.30001406, caniuse-lite@npm:^1.0.30001579, caniuse-lite@npm:^1.0.30001737":
+"caniuse-lite@npm:^1.0.30001406, caniuse-lite@npm:^1.0.30001579, caniuse-lite@npm:^1.0.30001741":
   version: 1.0.30001741
   resolution: "caniuse-lite@npm:1.0.30001741"
   checksum: 0f2e90e1418a0b35923735420a0a0f9d2aa91eb6e0e2ae955e386155b402892ed4aa9996aae644b9f0cf2cf6a2af52c9467d4f8fc1d1710e8e4c961f12bdec67
@@ -6934,6 +6944,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+daisyui@latest:
+  version: 5.1.10
+  resolution: "daisyui@npm:5.1.10"
+  checksum: 303a8b0d1d4a0ebf7745a412e2c445e3040fed9ccaf57024e2c85c77242bb183282e192f828ce4788d0436e224eb8a178fbe0fb38050b1203c4962eb49d0ceb5
+  languageName: node
+  linkType: hard
+
 "daisyui@npm:^4.7.3":
   version: 4.12.24
   resolution: "daisyui@npm:4.12.24"
@@ -6943,13 +6960,6 @@ __metadata:
     picocolors: ^1
     postcss-js: ^4
   checksum: 7c503bb64e64067b7ac58c95c85e3af02294413575127bcfd727fa1a841d956ab4b1e7cec7f4ca5466dd86c2fb96a6642f8f6c4f1e4a059701da908d4bd24d7e
-  languageName: node
-  linkType: hard
-
-"daisyui@npm:latest":
-  version: 5.1.9
-  resolution: "daisyui@npm:5.1.9"
-  checksum: 64142e683a23c21d64a09fca3d21ebcf14093b59d18c470089f12fd147634bf36ef2d02e7896d4c8ed44229f960293a53db533c8363328e2552a9c2bf7bef50c
   languageName: node
   linkType: hard
 
@@ -7004,14 +7014,14 @@ __metadata:
   linkType: hard
 
 "debug@npm:4, debug@npm:^4.1.0, debug@npm:^4.1.1, debug@npm:^4.3.1, debug@npm:^4.3.2, debug@npm:^4.3.4, debug@npm:^4.3.7, debug@npm:^4.4.0, debug@npm:^4.4.1":
-  version: 4.4.1
-  resolution: "debug@npm:4.4.1"
+  version: 4.4.3
+  resolution: "debug@npm:4.4.3"
   dependencies:
     ms: ^2.1.3
   peerDependenciesMeta:
     supports-color:
       optional: true
-  checksum: a43826a01cda685ee4cec00fb2d3322eaa90ccadbef60d9287debc2a886be3e835d9199c80070ede75a409ee57828c4c6cd80e4b154f2843f0dc95a570dc0729
+  checksum: 4805abd570e601acdca85b6aa3757186084a45cff9b2fa6eee1f3b173caa776b45f478b2a71a572d616d2010cea9211d0ac4a02a610e4c18ac4324bde3760834
   languageName: node
   linkType: hard
 
@@ -7127,9 +7137,9 @@ __metadata:
   linkType: hard
 
 "detect-libc@npm:^2.0.0, detect-libc@npm:^2.0.3, detect-libc@npm:^2.0.4":
-  version: 2.0.4
-  resolution: "detect-libc@npm:2.0.4"
-  checksum: 3d186b7d4e16965e10e21db596c78a4e131f9eee69c0081d13b85e6a61d7448d3ba23fe7997648022bdfa3b0eb4cc3c289a44c8188df949445a20852689abef6
+  version: 2.1.0
+  resolution: "detect-libc@npm:2.1.0"
+  checksum: a6430901d590bacc622e4304b9510fa99f5f8e71be7b5272d5dd03e07f361b9b5452da3416a8215125575946ec3c97c82bd6c51937a3923ab33405481a70e9ae
   languageName: node
   linkType: hard
 
@@ -7254,10 +7264,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"electron-to-chromium@npm:^1.5.211":
-  version: 1.5.215
-  resolution: "electron-to-chromium@npm:1.5.215"
-  checksum: bb9cc85f51334fa9ae7ba3c2c77739616004c924e9282e955f39d90025ec40994fba9fd8d0128004e23fdfecdbe89cf9e04a1199c11c65c0213b1e090aa8c290
+"electron-to-chromium@npm:^1.5.218":
+  version: 1.5.218
+  resolution: "electron-to-chromium@npm:1.5.218"
+  checksum: 869953636f9d7ff865c827a65e3a8e5f2b4162f1ba58389d93e19f2c945001a2e5925d2c29b49af57c2ddbbf75c6205d01d472bf0d54085c42d606b97fd76eab
   languageName: node
   linkType: hard
 
@@ -9216,9 +9226,9 @@ __metadata:
   linkType: hard
 
 "is-arrayish@npm:^0.3.1":
-  version: 0.3.2
-  resolution: "is-arrayish@npm:0.3.2"
-  checksum: 977e64f54d91c8f169b59afcd80ff19227e9f5c791fa28fa2e5bce355cbaf6c2c356711b734656e80c9dd4a854dd7efcf7894402f1031dfc5de5d620775b4d5f
+  version: 0.3.4
+  resolution: "is-arrayish@npm:0.3.4"
+  checksum: 09816634eb7b6e357067f6b49c7656b4aff6d8b25486553d086bab53ce0f929c0293906539503b2a317f3137b5a5cd7e9ea01305f6090c0037c4340d9121420d
   languageName: node
   linkType: hard
 
@@ -10854,10 +10864,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"node-releases@npm:^2.0.19":
-  version: 2.0.20
-  resolution: "node-releases@npm:2.0.20"
-  checksum: 2a0a6e1505e0a5fad1b82de1779ca98c4950f1e2450afe18ccb5d00bf745104b017bf87db31a00bd0c017abcc24b11ed0ef5bd77a71fa7c19ee64394576c40ef
+"node-releases@npm:^2.0.21":
+  version: 2.0.21
+  resolution: "node-releases@npm:2.0.21"
+  checksum: 191f8245e18272971650eb45151c5891313bca27507a8f634085bd8c98a9cb9492686ef6182176866ceebff049646ef6cd5fb5ca46d5b5ca00ce2c69185d84c4
   languageName: node
   linkType: hard
 
@@ -11802,12 +11812,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"regenerate-unicode-properties@npm:^10.2.0":
-  version: 10.2.0
-  resolution: "regenerate-unicode-properties@npm:10.2.0"
+"regenerate-unicode-properties@npm:^10.2.2":
+  version: 10.2.2
+  resolution: "regenerate-unicode-properties@npm:10.2.2"
   dependencies:
     regenerate: ^1.4.2
-  checksum: d5c5fc13f8b8d7e16e791637a4bfef741f8d70e267d51845ee7d5404a32fa14c75b181c4efba33e4bff8b0000a2f13e9773593713dfe5b66597df4259275ce63
+  checksum: 7ae4c1c32460c4360e3118c45eec0621424908f430fdd6f162c9172067786bf2b1682fbc885a33b26bc85e76e06f4d3f398b52425e801b0bb0cbae147dafb0b2
   languageName: node
   linkType: hard
 
@@ -11833,16 +11843,16 @@ __metadata:
   linkType: hard
 
 "regexpu-core@npm:^6.2.0":
-  version: 6.2.0
-  resolution: "regexpu-core@npm:6.2.0"
+  version: 6.3.1
+  resolution: "regexpu-core@npm:6.3.1"
   dependencies:
     regenerate: ^1.4.2
-    regenerate-unicode-properties: ^10.2.0
+    regenerate-unicode-properties: ^10.2.2
     regjsgen: ^0.8.0
     regjsparser: ^0.12.0
     unicode-match-property-ecmascript: ^2.0.0
-    unicode-match-property-value-ecmascript: ^2.1.0
-  checksum: 67d3c4a3f6c99bc80b5d690074a27e6f675be1c1739f8a9acf028fbc36f1a468472574ea65e331e217995198ba4404d7878f3cb3739a73552dd3c70d3fb7f8e6
+    unicode-match-property-value-ecmascript: ^2.2.1
+  checksum: 601a8298bca4d074c239e3b989b3b5f7532e4c8bde4e6d45690d4ba01d4f331869df3899a260a0fd88ecdb8902082725845447b0e2a3e1b0a1364131970489cb
   languageName: node
   linkType: hard
 
@@ -12548,11 +12558,11 @@ __metadata:
   linkType: hard
 
 "simple-swizzle@npm:^0.2.2":
-  version: 0.2.2
-  resolution: "simple-swizzle@npm:0.2.2"
+  version: 0.2.4
+  resolution: "simple-swizzle@npm:0.2.4"
   dependencies:
     is-arrayish: ^0.3.1
-  checksum: a7f3f2ab5c76c4472d5c578df892e857323e452d9f392e1b5cf74b74db66e6294a1e1b8b390b519fa1b96b5b613f2a37db6cffef52c3f1f8f3c5ea64eb2d54c0
+  checksum: 9a2f6f39a6b9fab68f96903523bf19953ec21e5e843108154cf47a9cc0f78955dd44f64499ffb71a849ac10c758d9fab7533627c7ca3ab40b5c177117acfdc1b
   languageName: node
   linkType: hard
 
@@ -12872,11 +12882,11 @@ __metadata:
   linkType: hard
 
 "strip-ansi-cjs@npm:strip-ansi@^6.0.1, strip-ansi@npm:^6.0.0, strip-ansi@npm:^6.0.1":
-  version: 6.0.1
-  resolution: "strip-ansi@npm:6.0.1"
+  version: 7.1.0
+  resolution: "strip-ansi@npm:7.1.0"
   dependencies:
-    ansi-regex: ^5.0.1
-  checksum: f3cd25890aef3ba6e1a74e20896c21a46f482e93df4a06567cebf2b57edabb15133f1f94e57434e0a958d61186087b1008e89c94875d019910a213181a14fc8c
+    ansi-regex: ^6.0.1
+  checksum: 859c73fcf27869c22a4e4d8c6acfe690064659e84bef9458aa6d13719d09ca88dcfd40cbf31fd0be63518ea1a643fe070b4827d353e09533a5b0b9fd4553d64d
   languageName: node
   linkType: hard
 
@@ -13636,10 +13646,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"undici-types@npm:~7.10.0":
-  version: 7.10.0
-  resolution: "undici-types@npm:7.10.0"
-  checksum: 6917fcd8c80963919fe918952f9243a6749af0e3f759a39f8d2c2486144a66c86ae4125aebbce700b636cb1dcd45e85eb8c49c60d60738a97b63f0e89ef9b053
+"undici-types@npm:~7.11.0":
+  version: 7.11.0
+  resolution: "undici-types@npm:7.11.0"
+  checksum: 8f6d0dc0e4d96aff2f2d87163a40643d93d841484b06dbaeef0ec534ddbfeaa8459918ac990467263f71f229f9891dcc36242f51d71dcce293ff86f4c16f66b4
   languageName: node
   linkType: hard
 
@@ -13669,10 +13679,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"unicode-match-property-value-ecmascript@npm:^2.1.0":
-  version: 2.2.0
-  resolution: "unicode-match-property-value-ecmascript@npm:2.2.0"
-  checksum: 9e3151e1d0bc6be35c4cef105e317c04090364173e8462005b5cde08a1e7c858b6586486cfebac39dc2c6c8c9ee24afb245de6d527604866edfa454fe2a35fae
+"unicode-match-property-value-ecmascript@npm:^2.2.1":
+  version: 2.2.1
+  resolution: "unicode-match-property-value-ecmascript@npm:2.2.1"
+  checksum: e6c73e07bb4dc4aa399797a14b170e84a30ed290bcf97cc4305cf67dde8744119721ce17cef03f4f9d4ff48654bfa26eadc7fe1e8dd4b71b8f3b2e9a9742f013
   languageName: node
   linkType: hard
 
@@ -13942,8 +13952,8 @@ __metadata:
   linkType: hard
 
 "viem@npm:^2.21.1":
-  version: 2.37.4
-  resolution: "viem@npm:2.37.4"
+  version: 2.37.5
+  resolution: "viem@npm:2.37.5"
   dependencies:
     "@noble/curves": 1.9.1
     "@noble/hashes": 1.8.0
@@ -13958,7 +13968,7 @@ __metadata:
   peerDependenciesMeta:
     typescript:
       optional: true
-  checksum: 604ed7508d5ad45d18c86d3af17c51c6aa94b97607bbf910e90433fdeeb79b098529c6ab90da6a431fc6ce3e7e64c27bdaa22a6d2e200cd3add708a9d8308e1e
+  checksum: 07f282375733511ab31eda2f3b7cc21cc9386c5468a6295c5dc250d7ddb6a9dbdc927d9aa6d88cef04e9b36c351e0b24000000fc4807e44a91c83a5cf6a5c38b
   languageName: node
   linkType: hard
 
